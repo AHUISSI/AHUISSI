@@ -114,3 +114,35 @@ To become a Space Telecommunications and Embedded Systems Engineer, contributing
     <img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github">
   </a>
 </p>
+
+<h2 align="center">📚 Currently Learning</h2>
+
+- **Embedded Systems:** ESP32-S3 architecture and ESP-IDF
+- **Real-Time Systems:** FreeRTOS and task management
+- **Programming:** C/C++ for embedded development
+- **Communication:** I2C, SPI, UART and satellite communication
+- **Space Engineering:** CubeSat OBC architecture and subsystem integration
+- **Technical English:** Engineering communication and documentation
+
+<h2 align="center">🎯 Professional Goals</h2>
+
+- Contribute to innovative CubeSat and satellite engineering projects.
+- Develop expertise in space telecommunications and embedded systems.
+- Improve my skills in On-Board Computer design and subsystem integration.
+- Collaborate with international engineering teams.
+- Participate in research and development in the space industry.
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  I am open to technical discussions, research collaborations,
+  and opportunities in space engineering.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/salomon-ahuissi/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
+  </a>
+</p>
+
+
