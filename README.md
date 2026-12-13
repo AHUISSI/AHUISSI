@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Téléchargements/avatar.png" width="180" alt="AHUISSI profile picture">
+  <img src="./Téléchargements/Avatar.png" width="180" alt="AHUISSI profile picture">
 </p>
 <h1 align="center">Hi, I'm AHUISSI 👋</h1>
 
