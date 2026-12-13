@@ -1,20 +1,16 @@
 <p align="center">
   <img src="./assets/Avatar.png" width="180" alt="AHUISSI profile picture">
 </p>
+<div align="center">
+  <a href="https://www.linkedin.com/in/salomon-ahuissi/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+</div>
 <h1 align="center">Hi, I'm AHUISSI 👋</h1>
 
 <h3 align="center">
   Aspiring Space Telecommunications & Embedded Systems Engineer </h3>
   
-<p align="center">
-  <a href="https://www.linkedin.com/in/salomon-ahuissi">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin">
-  </a>
-
-  <a href="https://github.com/AHUISSI">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?logo=github">
-  </a>
-</p>
 
 
 I am an IT graduate interested in space engineering, satellite communications, and embedded systems.
