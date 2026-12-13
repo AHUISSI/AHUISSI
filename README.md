@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/salomon-ahuissi/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="https://github.com/AHUISSImon">
+  <a href="https://github.com/AHUISSI">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </div>
