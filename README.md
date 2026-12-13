@@ -90,22 +90,27 @@ To become a Space Telecommunications and Embedded Systems Engineer, contributing
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
+
 <h2 align="center">🛰️ Featured Projects</h2>
 
-<h3>1. CubeSat – On-Board Computer & Communication Systems</h3>
+<h3>CubeSat – On-Board Computer & Communication Systems</h3>
 
 <p>
-  Participation in the design and development of a CubeSat prototype,
-  focusing on the On-Board Computer (OBC) and communication systems.
+  Contribution to a CubeSat engineering project, focusing on
+  On-Board Computer (OBC) architecture and communication systems.
 </p>
 
-**Key Areas:**
-- OBC architecture and embedded systems
-- ESP32-S3 microcontroller
-- Inter-subsystem communication protocols (I2C, SPI, UART)
+**My Role:** OBC & Communications Team
+
+**Technical Areas:**
+- On-Board Computer (OBC) architecture
+- ESP32-S3 embedded systems
+- I2C, SPI and UART communication protocols
 - PCB design with KiCad
 - Satellite communication systems
 
-**Role:** OBC & Communications Team
-
-
+<p>
+  <a href="https://github.com/AHUISSI/Conception-CubeSat">
+    <img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github">
+  </a>
+</p>
