@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm AHUISSI 👋
 
-<!--
-**AHUISSI/AHUISSI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Space Telecommunications & Embedded Systems Engineer
 
-Here are some ideas to get you started:
+I am an IT graduate interested in space engineering, satellite communications, and embedded systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to contribute to the design, development, and research of reliable embedded and communication systems for space applications.
+
+### 🚀 Areas of Interest
+
+- Space Telecommunications
+- Embedded Systems Engineering
+- CubeSat and On-Board Computer (OBC)
+- Satellite Communication Systems
+- Electronics and PCB Design
+- Research and Development
+
+### 🛠️ Technical Tools
+
+- **Programming:** Python, C/C++ (foundational knowledge)
+- **Development:** Visual Studio Code, Git, GitHub
+- **Electronics:** KiCad
+- **Embedded Systems:** ESP32-S3 (learning and development)
+
+### 🛰️ Current Focus
+
+- CubeSat On-Board Computer (OBC) architecture
+- Embedded systems and communication interfaces
+- Satellite-to-ground communication systems
+- Engineering documentation and technical research
+
+### 🎯 Professional Goal
+
+To become a Space Telecommunications and Embedded Systems Engineer, contributing to innovative space missions and international engineering projects.
+
+### 📫 Contact
+
+GitHub: https://github.com/AHUISSI
