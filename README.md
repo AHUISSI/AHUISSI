@@ -4,8 +4,8 @@
 <h1 align="center">Hi, I'm AHUISSI 👋</h1>
 
 <h3 align="center">
-  Space Telecommunications & Embedded Systems Engineer
-</h3>
+  Aspiring Space Telecommunications & Embedded Systems Engineer </h3>
+  
 <p align="center">
   <a href="https://www.linkedin.com/in/salomon-ahuissi">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin">
@@ -15,12 +15,9 @@
     <img src="https://img.shields.io/badge/GitHub-Profile-black?logo=github">
   </a>
 </p>
-# Hi, I'm AHUISSI 👋
 
-### Aspiring Space Telecommunications & Embedded Systems Engineer
 
 I am an IT graduate interested in space engineering, satellite communications, and embedded systems.
-
 My goal is to contribute to the design, development, and research of reliable embedded and communication systems for space applications.
 
 ### 🚀 Areas of Interest
@@ -49,7 +46,3 @@ My goal is to contribute to the design, development, and research of reliable em
 ### 🎯 Professional Goal
 
 To become a Space Telecommunications and Embedded Systems Engineer, contributing to innovative space missions and international engineering projects.
-
-### 📫 Contact
-
-GitHub: https://github.com/AHUISSI
