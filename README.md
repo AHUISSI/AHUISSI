@@ -45,3 +45,17 @@ My goal is to contribute to the design, development, and research of reliable em
 ### 🎯 Professional Goal
 
 To become a Space Telecommunications and Embedded Systems Engineer, contributing to innovative space missions and international engineering projects.
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api?username=AHUISSI&show_icons=true&theme=tokyonight&hide_border=true"
+  />
+
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHUISSI&layout=compact&theme=tokyonight&hide_border=true"
+  />
+
+</div>
