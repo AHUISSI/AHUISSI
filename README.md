@@ -61,35 +61,53 @@ To become a Space Telecommunications and Embedded Systems Engineer, contributing
 </table>
 
 
-<h2 align="center">🛠️ Technical Skills</h2>
 
-<h3 align="center">Programming</h3>
+<h2 align="center">⚡ TECHNICAL SKILLS</h2>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3984D6&center=true&vCenter=true&width=500&lines=Space+Telecommunications;Embedded+Systems;CubeSat+Engineering;Software+Development" />
 </p>
 
-<h3 align="center">Embedded Systems</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=for-the-badge&logo=espressif&logoColor=white">
-  <img src="https://img.shields.io/badge/FreeRTOS-008080?style=for-the-badge">
-</p>
+<table align="center">
+<tr>
+<td align="center" width="50%">
 
-<h3 align="center">Communication Protocols</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/I2C-4B8BBE?style=for-the-badge">
-  <img src="https://img.shields.io/badge/SPI-6A5ACD?style=for-the-badge">
-  <img src="https://img.shields.io/badge/UART-2E8B57?style=for-the-badge">
-</p>
+### 💻 Programming
 
-<h3 align="center">Engineering Tools</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" />
+
+</td>
+<td align="center" width="50%">
+
+### 🔌 Embedded Systems
+
+<img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/FreeRTOS-008080?style=for-the-badge" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### 📡 Communication Protocols
+
+<img src="https://img.shields.io/badge/I2C-4B8BBE?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SPI-6A5ACD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UART-2E8B57?style=for-the-badge" />
+
+</td>
+<td align="center">
+
+### 🛠️ Engineering Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" />
+
+</td>
+</tr>
+</table>
+
 
 
 <h2 align="center">🛰️ Featured Projects</h2>
