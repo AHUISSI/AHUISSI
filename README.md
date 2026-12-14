@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/Avatar.png" width="180" alt="AHUISSI profile picture">
+  <img src="./assets/avatar2.png" width="180" alt="AHUISSI profile picture">
 </p>
 <div align="center">
   <a href="https://www.linkedin.com/in/salomon-ahuissi/">
