@@ -60,6 +60,9 @@ To become a Space Telecommunications and Embedded Systems Engineer, contributing
 </tr>
 </table>
 
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%">
+</p>
 
 
 <h2 align="center">⚡ TECHNICAL SKILLS</h2>
